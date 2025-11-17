@@ -1,0 +1,10 @@
+235M	/home/aril
+171M	/home/aril/.local/share
+171M	/home/aril/.local
+170M	/home/aril/.local/share/Trash/files/mahasiswa/project_os
+170M	/home/aril/.local/share/Trash/files/mahasiswa
+170M	/home/aril/.local/share/Trash/files
+170M	/home/aril/.local/share/Trash
+100M	/home/aril/.local/share/Trash/files/mahasiswa/project_os/file_100mb.bin
+50M	/home/aril/.local/share/Trash/files/mahasiswa/project_os/file_50mb.bin
+40M	/home/aril/snap
